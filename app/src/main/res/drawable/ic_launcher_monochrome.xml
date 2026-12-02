@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Top-left tile (full weight): (26, 26) 24x24, r=7 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M33,26 H43 A7,7 0 0,1 50,33 V43 A7,7 0 0,1 43,50 H33 A7,7 0 0,1 26,43 V33 A7,7 0 0,1 33,26 Z" />
+
+    <!-- Top-right tile (soft tonal step): (58, 26) 24x24, r=7 -->
+    <path
+        android:fillAlpha="0.72"
+        android:fillColor="#FFFFFF"
+        android:pathData="M65,26 H75 A7,7 0 0,1 82,33 V43 A7,7 0 0,1 75,50 H65 A7,7 0 0,1 58,43 V33 A7,7 0 0,1 65,26 Z" />
+
+    <!-- Bottom-left tile (soft tonal step): (26, 58) 24x24, r=7 -->
+    <path
+        android:fillAlpha="0.72"
+        android:fillColor="#FFFFFF"
+        android:pathData="M33,58 H43 A7,7 0 0,1 50,65 V75 A7,7 0 0,1 43,82 H33 A7,7 0 0,1 26,75 V65 A7,7 0 0,1 33,58 Z" />
+
+    <!-- Bottom-right open sync orbit: center (70, 70), r=9.2 -->
+    <path
+        android:pathData="M70,60.8 A9.2,9.2 0 0,1 78.4,66.4"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeWidth="3.3" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M80.3,62.1 L80.5,69.5 L73.9,66.8 Z" />
+
+    <path
+        android:pathData="M70,79.2 A9.2,9.2 0 0,1 61.6,73.6"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeWidth="3.3" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M59.7,77.9 L59.5,70.5 L66.1,73.2 Z" />
+
+</vector>
